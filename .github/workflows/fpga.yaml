@@ -14,4 +14,4 @@ jobs:
           submodules: recursive
 
       - name: FPGA bitstream for ChipDiscover FPGA dev board
-        uses: chipfoundry/tt-gds-action/fpga/ice40up5k@main
+        uses: jordag2-svg/tt-gds-action/fpga/ice40up5k@main
